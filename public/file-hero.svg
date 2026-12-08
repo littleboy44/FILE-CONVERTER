@@ -1,0 +1,47 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" fill="none">
+  <defs>
+    <linearGradient id="folder" x1="180" y1="130" x2="550" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72B5FF"/><stop offset="1" stop-color="#2878E8"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#EAF2FF"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="760" height="520" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <ellipse cx="380" cy="430" rx="250" ry="35" fill="#A9C8F4" opacity=".28" filter="url(#shadow)"/>
+  <circle cx="590" cy="125" r="48" fill="#EAF3FF"/>
+  <circle cx="140" cy="330" r="28" fill="#FFF1D2"/>
+  <path d="M177 190c0-18 14-32 32-32h106l48 45h168c19 0 34 15 34 34v151c0 20-16 36-36 36H213c-20 0-36-16-36-36V190Z" fill="url(#folder)" stroke="#216BD0" stroke-width="5"/>
+  <path d="M177 239c0-18 15-33 33-33h319c20 0 36 16 36 36v146c0 20-16 36-36 36H213c-20 0-36-16-36-36V239Z" fill="#4B98F2"/>
+  <path d="M210 252h315" stroke="#9BC9FF" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <g transform="translate(260 88) rotate(-9 58 75)">
+    <rect width="116" height="150" rx="15" fill="url(#paper)" stroke="#D6E5FA" stroke-width="3"/>
+    <path d="M25 38h65M25 55h65M25 72h42" stroke="#A9BEDD" stroke-width="7" stroke-linecap="round"/>
+    <rect x="22" y="96" width="72" height="34" rx="8" fill="#E84D4D"/>
+    <text x="58" y="119" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="white" text-anchor="middle">PDF</text>
+  </g>
+  <g transform="translate(455 85) rotate(10 48 65)">
+    <rect width="100" height="132" rx="14" fill="url(#paper)" stroke="#D6E5FA" stroke-width="3"/>
+    <rect x="17" y="82" width="66" height="30" rx="7" fill="#36B77A"/>
+    <text x="50" y="103" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="white" text-anchor="middle">JPG</text>
+    <path d="M20 27h60M20 43h45M20 59h55" stroke="#B7C9E2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(105 190)">
+    <rect width="92" height="112" rx="16" fill="#FFF" stroke="#DCE8F8" stroke-width="3"/>
+    <rect x="15" y="65" width="62" height="29" rx="7" fill="#8B6CE8"/>
+    <text x="46" y="85" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="white" text-anchor="middle">DOC</text>
+    <path d="M18 24h56M18 39h43" stroke="#B7C9E2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(555 270)">
+    <rect width="96" height="116" rx="17" fill="#FFF" stroke="#DCE8F8" stroke-width="3"/>
+    <rect x="14" y="68" width="68" height="30" rx="7" fill="#F2A72E"/>
+    <text x="48" y="88" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="white" text-anchor="middle">MP4</text>
+    <path d="M19 25h58M19 41h42" stroke="#B7C9E2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <circle cx="380" cy="300" r="43" fill="#FFF" stroke="#DCEAFF" stroke-width="5"/>
+  <path d="M358 300h42m-15-15 15 15-15 15" stroke="#2678E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m140 115 8 18 18 8-18 8-8 18-8-18-18-8 18-8 8-18Z" fill="#F7C65B"/>
+  <path d="m625 190 6 13 13 6-13 6-6 13-6-13-13-6 13-6 6-13Z" fill="#71B8FF"/>
+</svg>
