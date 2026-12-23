@@ -1,6 +1,7 @@
-﻿import { useRef, useState, useEffect } from 'react'
+import { useRef, useState, useEffect } from 'react'
 import './App.css'
 import DocumentPdfTools from './DocumentPdfTools'
+import InfoPages from './InfoPages'
 
 type Category = 'image' | 'pdf' | 'document'
 type ImageFormat = 'image/png' | 'image/jpeg' | 'image/webp'
@@ -373,13 +374,13 @@ async function convertImage() {
 
       </main>
 
-      <footer className="site-footer">
+      <InfoPages />`r`n`r`n      <footer className="site-footer">
         <a className="brand footer-brand" href="#"><span className="brand-symbol">F</span><span>File<span>Converter</span></span></a>
         <nav className="footer-links" aria-label="서비스 안내">
           <a href="#terms">이용약관</a><i>|</i>
           <a href="#privacy">개인정보처리방침</a><i>|</i>
           <a href="#help">도움말</a><i>|</i>
-          <a href="mailto:support@example.com">문의하기</a>
+          <a href="mailto:Pinout6@gmail.com">문의하기</a>
         </nav>
         <p className="copyright">더 쉽고, 더 빠른 파일 변환의 시작　© 2026 FileConverter</p>
       </footer>
