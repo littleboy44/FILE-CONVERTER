@@ -380,8 +380,7 @@ async function convertImage() {
           <a href="#terms">이용약관</a><i>|</i>
           <a href="#privacy">개인정보처리방침</a><i>|</i>
           <a href="#help">도움말</a><i>|</i>
-          <a href="mailto:Pinout6@gmail.com">문의하기</a>
-        </nav>
+          </nav>
         <p className="copyright">더 쉽고, 더 빠른 파일 변환의 시작　© 2026 FileConverter</p>
       </footer>
     </div>
